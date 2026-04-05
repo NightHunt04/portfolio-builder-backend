@@ -1,0 +1,10 @@
+.env
+node_modules
+dist
+combined_log.log
+error.log
+test-token
+env*
+.env*
+combined_log*
+error_log*
